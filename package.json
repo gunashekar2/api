@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "express": "^4.21.2",
+    "path": "^0.12.7"
+  },
+  "name": "nodejs-assignment2",
+  "version": "1.0.0",
+  "main": "exercise1.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+     "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
